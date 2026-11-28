@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 14:51 UTC",
+  "updated": "2026-11-28 23:11 UTC",
   "standings": [
     {
       "rank": 1,
@@ -55,6 +55,32 @@
     },
     {
       "rank": 5,
+      "name": "Brentford FC",
+      "abbr": "BRE",
+      "w": 5,
+      "d": 5,
+      "l": 2,
+      "pts": 20,
+      "gf": 24,
+      "ga": 11,
+      "gd": 13,
+      "played": 12
+    },
+    {
+      "rank": 6,
+      "name": "Leeds United FC",
+      "abbr": "LEE",
+      "w": 5,
+      "d": 5,
+      "l": 2,
+      "pts": 20,
+      "gf": 17,
+      "ga": 9,
+      "gd": 8,
+      "played": 12
+    },
+    {
+      "rank": 7,
       "name": "AFC Bournemouth",
       "abbr": "BOU",
       "w": 5,
@@ -64,32 +90,6 @@
       "gf": 18,
       "ga": 14,
       "gd": 4,
-      "played": 11
-    },
-    {
-      "rank": 6,
-      "name": "Brentford FC",
-      "abbr": "BRE",
-      "w": 4,
-      "d": 5,
-      "l": 2,
-      "pts": 17,
-      "gf": 20,
-      "ga": 11,
-      "gd": 9,
-      "played": 11
-    },
-    {
-      "rank": 7,
-      "name": "Leeds United FC",
-      "abbr": "LEE",
-      "w": 4,
-      "d": 5,
-      "l": 2,
-      "pts": 17,
-      "gf": 14,
-      "ga": 9,
-      "gd": 5,
       "played": 11
     },
     {
@@ -133,6 +133,19 @@
     },
     {
       "rank": 11,
+      "name": "Aston Villa FC",
+      "abbr": "AVL",
+      "w": 3,
+      "d": 6,
+      "l": 3,
+      "pts": 15,
+      "gf": 16,
+      "ga": 19,
+      "gd": -3,
+      "played": 12
+    },
+    {
+      "rank": 12,
       "name": "Hull City AFC",
       "abbr": "HUL",
       "w": 3,
@@ -142,19 +155,6 @@
       "gf": 13,
       "ga": 11,
       "gd": 2,
-      "played": 11
-    },
-    {
-      "rank": 12,
-      "name": "Aston Villa FC",
-      "abbr": "AVL",
-      "w": 3,
-      "d": 5,
-      "l": 3,
-      "pts": 14,
-      "gf": 14,
-      "ga": 17,
-      "gd": -3,
       "played": 11
     },
     {
@@ -185,19 +185,32 @@
     },
     {
       "rank": 15,
+      "name": "Ipswich Town FC",
+      "abbr": "IPS",
+      "w": 3,
+      "d": 3,
+      "l": 6,
+      "pts": 12,
+      "gf": 17,
+      "ga": 24,
+      "gd": -7,
+      "played": 12
+    },
+    {
+      "rank": 16,
       "name": "Coventry City FC",
       "abbr": "COV",
       "w": 4,
       "d": 0,
-      "l": 7,
+      "l": 8,
       "pts": 12,
       "gf": 13,
-      "ga": 21,
-      "gd": -8,
-      "played": 11
+      "ga": 24,
+      "gd": -11,
+      "played": 12
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Fulham FC",
       "abbr": "FUL",
       "w": 2,
@@ -207,19 +220,6 @@
       "gf": 11,
       "ga": 13,
       "gd": -2,
-      "played": 11
-    },
-    {
-      "rank": 17,
-      "name": "Ipswich Town FC",
-      "abbr": "IPS",
-      "w": 3,
-      "d": 2,
-      "l": 6,
-      "pts": 11,
-      "gf": 15,
-      "ga": 22,
-      "gd": -7,
       "played": 11
     },
     {
@@ -241,12 +241,12 @@
       "abbr": "MUN",
       "w": 1,
       "d": 5,
-      "l": 5,
+      "l": 6,
       "pts": 8,
       "gf": 14,
-      "ga": 23,
-      "gd": -9,
-      "played": 11
+      "ga": 27,
+      "gd": -13,
+      "played": 12
     },
     {
       "rank": 20,

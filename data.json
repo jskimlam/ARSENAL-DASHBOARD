@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 08:20 UTC",
+  "updated": "2026-12-02 09:53 UTC",
   "standings": [
     {
       "rank": 1,
@@ -172,6 +172,19 @@
     },
     {
       "rank": 14,
+      "name": "Coventry City FC",
+      "abbr": "COV",
+      "w": 5,
+      "d": 0,
+      "l": 8,
+      "pts": 15,
+      "gf": 15,
+      "ga": 24,
+      "gd": -9,
+      "played": 13
+    },
+    {
+      "rank": 15,
       "name": "Nottingham Forest FC",
       "abbr": "NOT",
       "w": 3,
@@ -184,30 +197,17 @@
       "played": 12
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Ipswich Town FC",
       "abbr": "IPS",
       "w": 3,
       "d": 3,
-      "l": 6,
+      "l": 7,
       "pts": 12,
       "gf": 17,
-      "ga": 24,
-      "gd": -7,
-      "played": 12
-    },
-    {
-      "rank": 16,
-      "name": "Coventry City FC",
-      "abbr": "COV",
-      "w": 4,
-      "d": 0,
-      "l": 8,
-      "pts": 12,
-      "gf": 13,
-      "ga": 24,
-      "gd": -11,
-      "played": 12
+      "ga": 26,
+      "gd": -9,
+      "played": 13
     },
     {
       "rank": 17,

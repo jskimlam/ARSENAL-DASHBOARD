@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 14:15 UTC",
+  "updated": "2026-12-04 09:26 UTC",
   "standings": [
     {
       "rank": 1,
@@ -94,6 +94,19 @@
     },
     {
       "rank": 8,
+      "name": "Tottenham Hotspur FC",
+      "abbr": "TOT",
+      "w": 5,
+      "d": 4,
+      "l": 4,
+      "pts": 19,
+      "gf": 15,
+      "ga": 12,
+      "gd": 3,
+      "played": 13
+    },
+    {
+      "rank": 9,
       "name": "Chelsea FC",
       "abbr": "CHE",
       "w": 6,
@@ -106,7 +119,7 @@
       "played": 13
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Newcastle United FC",
       "abbr": "NEW",
       "w": 5,
@@ -119,7 +132,7 @@
       "played": 13
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Hull City AFC",
       "abbr": "HUL",
       "w": 4,
@@ -130,19 +143,6 @@
       "ga": 14,
       "gd": 3,
       "played": 13
-    },
-    {
-      "rank": 11,
-      "name": "Tottenham Hotspur FC",
-      "abbr": "TOT",
-      "w": 5,
-      "d": 3,
-      "l": 4,
-      "pts": 18,
-      "gf": 14,
-      "ga": 11,
-      "gd": 3,
-      "played": 12
     },
     {
       "rank": 12,
@@ -198,6 +198,19 @@
     },
     {
       "rank": 16,
+      "name": "Fulham FC",
+      "abbr": "FUL",
+      "w": 2,
+      "d": 6,
+      "l": 5,
+      "pts": 12,
+      "gf": 13,
+      "ga": 16,
+      "gd": -3,
+      "played": 13
+    },
+    {
+      "rank": 17,
       "name": "Ipswich Town FC",
       "abbr": "IPS",
       "w": 3,
@@ -208,19 +221,6 @@
       "ga": 26,
       "gd": -9,
       "played": 13
-    },
-    {
-      "rank": 17,
-      "name": "Fulham FC",
-      "abbr": "FUL",
-      "w": 2,
-      "d": 5,
-      "l": 5,
-      "pts": 11,
-      "gf": 12,
-      "ga": 15,
-      "gd": -3,
-      "played": 12
     },
     {
       "rank": 18,

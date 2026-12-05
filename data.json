@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 05:30 UTC",
+  "updated": "2026-12-05 14:58 UTC",
   "standings": [
     {
       "rank": 1,
@@ -33,12 +33,12 @@
       "abbr": "LIV",
       "w": 7,
       "d": 4,
-      "l": 2,
+      "l": 3,
       "pts": 25,
       "gf": 21,
-      "ga": 12,
-      "gd": 9,
-      "played": 13
+      "ga": 15,
+      "gd": 6,
+      "played": 14
     },
     {
       "rank": 4,
@@ -68,6 +68,19 @@
     },
     {
       "rank": 6,
+      "name": "Chelsea FC",
+      "abbr": "CHE",
+      "w": 7,
+      "d": 1,
+      "l": 6,
+      "pts": 22,
+      "gf": 27,
+      "ga": 24,
+      "gd": 3,
+      "played": 14
+    },
+    {
+      "rank": 7,
       "name": "Brentford FC",
       "abbr": "BRE",
       "w": 5,
@@ -80,7 +93,7 @@
       "played": 13
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Leeds United FC",
       "abbr": "LEE",
       "w": 5,
@@ -93,7 +106,7 @@
       "played": 13
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Tottenham Hotspur FC",
       "abbr": "TOT",
       "w": 5,
@@ -103,19 +116,6 @@
       "gf": 15,
       "ga": 12,
       "gd": 3,
-      "played": 13
-    },
-    {
-      "rank": 9,
-      "name": "Chelsea FC",
-      "abbr": "CHE",
-      "w": 6,
-      "d": 1,
-      "l": 6,
-      "pts": 19,
-      "gf": 24,
-      "ga": 24,
-      "gd": 0,
       "played": 13
     },
     {

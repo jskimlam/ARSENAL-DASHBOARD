@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-06 14:58 UTC",
+  "updated": "2026-12-06 23:47 UTC",
   "standings": [
     {
       "rank": 1,
       "name": "Arsenal FC",
       "abbr": "ARS",
       "w": 9,
-      "d": 3,
+      "d": 4,
       "l": 1,
-      "pts": 30,
-      "gf": 20,
-      "ga": 10,
+      "pts": 31,
+      "gf": 21,
+      "ga": 11,
       "gd": 10,
-      "played": 13
+      "played": 14
     },
     {
       "rank": 2,
@@ -120,32 +120,19 @@
     },
     {
       "rank": 10,
-      "name": "Newcastle United FC",
-      "abbr": "NEW",
+      "name": "Tottenham Hotspur FC",
+      "abbr": "TOT",
       "w": 5,
       "d": 5,
       "l": 4,
       "pts": 20,
-      "gf": 18,
-      "ga": 19,
-      "gd": -1,
+      "gf": 16,
+      "ga": 13,
+      "gd": 3,
       "played": 14
     },
     {
       "rank": 11,
-      "name": "Tottenham Hotspur FC",
-      "abbr": "TOT",
-      "w": 5,
-      "d": 4,
-      "l": 4,
-      "pts": 19,
-      "gf": 15,
-      "ga": 12,
-      "gd": 3,
-      "played": 13
-    },
-    {
-      "rank": 12,
       "name": "Aston Villa FC",
       "abbr": "AVL",
       "w": 4,
@@ -158,6 +145,19 @@
       "played": 14
     },
     {
+      "rank": 12,
+      "name": "Newcastle United FC",
+      "abbr": "NEW",
+      "w": 5,
+      "d": 4,
+      "l": 5,
+      "pts": 19,
+      "gf": 18,
+      "ga": 20,
+      "gd": -2,
+      "played": 14
+    },
+    {
       "rank": 13,
       "name": "Everton FC",
       "abbr": "EVE",
@@ -165,8 +165,8 @@
       "d": 6,
       "l": 4,
       "pts": 18,
-      "gf": 15,
-      "ga": 18,
+      "gf": 16,
+      "ga": 19,
       "gd": -3,
       "played": 14
     },
@@ -204,8 +204,8 @@
       "d": 7,
       "l": 5,
       "pts": 13,
-      "gf": 14,
-      "ga": 17,
+      "gf": 15,
+      "ga": 18,
       "gd": -3,
       "played": 14
     },
@@ -224,6 +224,19 @@
     },
     {
       "rank": 18,
+      "name": "Sunderland AFC",
+      "abbr": "SUN",
+      "w": 3,
+      "d": 3,
+      "l": 8,
+      "pts": 12,
+      "gf": 10,
+      "ga": 21,
+      "gd": -11,
+      "played": 14
+    },
+    {
+      "rank": 19,
       "name": "Manchester United FC",
       "abbr": "MUN",
       "w": 2,
@@ -232,19 +245,6 @@
       "pts": 11,
       "gf": 18,
       "ga": 30,
-      "gd": -12,
-      "played": 14
-    },
-    {
-      "rank": 19,
-      "name": "Sunderland AFC",
-      "abbr": "SUN",
-      "w": 2,
-      "d": 4,
-      "l": 8,
-      "pts": 10,
-      "gf": 9,
-      "ga": 21,
       "gd": -12,
       "played": 14
     },

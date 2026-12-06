@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 05:09 UTC",
+  "updated": "2026-12-06 14:58 UTC",
   "standings": [
     {
       "rank": 1,
@@ -120,6 +120,19 @@
     },
     {
       "rank": 10,
+      "name": "Newcastle United FC",
+      "abbr": "NEW",
+      "w": 5,
+      "d": 5,
+      "l": 4,
+      "pts": 20,
+      "gf": 18,
+      "ga": 19,
+      "gd": -1,
+      "played": 14
+    },
+    {
+      "rank": 11,
       "name": "Tottenham Hotspur FC",
       "abbr": "TOT",
       "w": 5,
@@ -129,19 +142,6 @@
       "gf": 15,
       "ga": 12,
       "gd": 3,
-      "played": 13
-    },
-    {
-      "rank": 11,
-      "name": "Newcastle United FC",
-      "abbr": "NEW",
-      "w": 5,
-      "d": 4,
-      "l": 4,
-      "pts": 19,
-      "gf": 18,
-      "ga": 19,
-      "gd": -1,
       "played": 13
     },
     {
@@ -162,13 +162,13 @@
       "name": "Everton FC",
       "abbr": "EVE",
       "w": 4,
-      "d": 5,
+      "d": 6,
       "l": 4,
-      "pts": 17,
-      "gf": 14,
-      "ga": 17,
+      "pts": 18,
+      "gf": 15,
+      "ga": 18,
       "gd": -3,
-      "played": 13
+      "played": 14
     },
     {
       "rank": 14,
@@ -201,13 +201,13 @@
       "name": "Fulham FC",
       "abbr": "FUL",
       "w": 2,
-      "d": 6,
+      "d": 7,
       "l": 5,
-      "pts": 12,
-      "gf": 13,
-      "ga": 16,
+      "pts": 13,
+      "gf": 14,
+      "ga": 17,
       "gd": -3,
-      "played": 13
+      "played": 14
     },
     {
       "rank": 17,
@@ -240,13 +240,13 @@
       "name": "Sunderland AFC",
       "abbr": "SUN",
       "w": 2,
-      "d": 3,
+      "d": 4,
       "l": 8,
-      "pts": 9,
+      "pts": 10,
       "gf": 9,
       "ga": 21,
       "gd": -12,
-      "played": 13
+      "played": 14
     },
     {
       "rank": 20,

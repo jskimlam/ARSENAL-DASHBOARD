@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 11:51 UTC",
+  "updated": "2026-12-15 09:15 UTC",
   "standings": [
     {
       "rank": 1,
@@ -68,6 +68,19 @@
     },
     {
       "rank": 6,
+      "name": "Hull City AFC",
+      "abbr": "HUL",
+      "w": 6,
+      "d": 6,
+      "l": 3,
+      "pts": 24,
+      "gf": 21,
+      "ga": 14,
+      "gd": 7,
+      "played": 15
+    },
+    {
+      "rank": 7,
       "name": "Leeds United FC",
       "abbr": "LEE",
       "w": 6,
@@ -80,7 +93,7 @@
       "played": 15
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Chelsea FC",
       "abbr": "CHE",
       "w": 7,
@@ -93,7 +106,7 @@
       "played": 15
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Aston Villa FC",
       "abbr": "AVL",
       "w": 5,
@@ -106,7 +119,7 @@
       "played": 15
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Newcastle United FC",
       "abbr": "NEW",
       "w": 6,
@@ -119,7 +132,7 @@
       "played": 15
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "AFC Bournemouth",
       "abbr": "BOU",
       "w": 6,
@@ -132,30 +145,17 @@
       "played": 15
     },
     {
-      "rank": 11,
-      "name": "Hull City AFC",
-      "abbr": "HUL",
-      "w": 5,
-      "d": 6,
-      "l": 3,
-      "pts": 21,
-      "gf": 19,
-      "ga": 14,
-      "gd": 5,
-      "played": 14
-    },
-    {
       "rank": 12,
       "name": "Tottenham Hotspur FC",
       "abbr": "TOT",
       "w": 5,
       "d": 5,
-      "l": 4,
+      "l": 5,
       "pts": 20,
       "gf": 16,
-      "ga": 13,
-      "gd": 3,
-      "played": 14
+      "ga": 15,
+      "gd": 1,
+      "played": 15
     },
     {
       "rank": 13,

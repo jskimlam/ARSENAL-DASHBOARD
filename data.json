@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-20 16:36 UTC",
+  "updated": "2026-12-20 20:57 UTC",
   "standings": [
     {
       "rank": 1,
       "name": "Arsenal FC",
       "abbr": "ARS",
-      "w": 10,
-      "d": 5,
+      "w": 11,
+      "d": 4,
       "l": 1,
-      "pts": 35,
-      "gf": 25,
-      "ga": 12,
-      "gd": 13,
+      "pts": 37,
+      "gf": 28,
+      "ga": 14,
+      "gd": 14,
       "played": 16
     },
     {
@@ -224,19 +224,6 @@
     },
     {
       "rank": 18,
-      "name": "Manchester United FC",
-      "abbr": "MUN",
-      "w": 2,
-      "d": 6,
-      "l": 8,
-      "pts": 12,
-      "gf": 19,
-      "ga": 32,
-      "gd": -13,
-      "played": 16
-    },
-    {
-      "rank": 19,
       "name": "Crystal Palace FC",
       "abbr": "CRY",
       "w": 3,
@@ -249,7 +236,7 @@
       "played": 16
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Ipswich Town FC",
       "abbr": "IPS",
       "w": 3,
@@ -259,6 +246,19 @@
       "gf": 18,
       "ga": 35,
       "gd": -17,
+      "played": 16
+    },
+    {
+      "rank": 20,
+      "name": "Manchester United FC",
+      "abbr": "MUN",
+      "w": 2,
+      "d": 5,
+      "l": 9,
+      "pts": 11,
+      "gf": 21,
+      "ga": 35,
+      "gd": -14,
       "played": 16
     }
   ]

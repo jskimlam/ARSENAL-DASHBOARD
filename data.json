@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 13:55 UTC",
+  "updated": "2026-12-21 23:56 UTC",
   "standings": [
     {
       "rank": 1,
@@ -81,6 +81,19 @@
     },
     {
       "rank": 7,
+      "name": "Aston Villa FC",
+      "abbr": "AVL",
+      "w": 6,
+      "d": 7,
+      "l": 3,
+      "pts": 25,
+      "gf": 29,
+      "ga": 23,
+      "gd": 6,
+      "played": 16
+    },
+    {
+      "rank": 8,
       "name": "Newcastle United FC",
       "abbr": "NEW",
       "w": 7,
@@ -93,7 +106,7 @@
       "played": 16
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Hull City AFC",
       "abbr": "HUL",
       "w": 6,
@@ -106,20 +119,20 @@
       "played": 16
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Chelsea FC",
       "abbr": "CHE",
       "w": 7,
       "d": 2,
-      "l": 6,
+      "l": 7,
       "pts": 23,
       "gf": 30,
-      "ga": 27,
-      "gd": 3,
-      "played": 15
+      "ga": 29,
+      "gd": 1,
+      "played": 16
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "AFC Bournemouth",
       "abbr": "BOU",
       "w": 6,
@@ -130,19 +143,6 @@
       "ga": 22,
       "gd": 0,
       "played": 16
-    },
-    {
-      "rank": 11,
-      "name": "Aston Villa FC",
-      "abbr": "AVL",
-      "w": 5,
-      "d": 7,
-      "l": 3,
-      "pts": 22,
-      "gf": 27,
-      "ga": 23,
-      "gd": 4,
-      "played": 15
     },
     {
       "rank": 12,

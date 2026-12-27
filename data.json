@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-27 12:27 UTC",
+  "updated": "2026-12-27 21:45 UTC",
   "standings": [
     {
       "rank": 1,
       "name": "Arsenal FC",
       "abbr": "ARS",
       "w": 11,
-      "d": 4,
+      "d": 5,
       "l": 1,
-      "pts": 37,
-      "gf": 28,
-      "ga": 14,
+      "pts": 38,
+      "gf": 29,
+      "ga": 15,
       "gd": 14,
-      "played": 16
+      "played": 17
     },
     {
       "rank": 2,
@@ -94,6 +94,19 @@
     },
     {
       "rank": 8,
+      "name": "Chelsea FC",
+      "abbr": "CHE",
+      "w": 8,
+      "d": 2,
+      "l": 7,
+      "pts": 26,
+      "gf": 33,
+      "ga": 30,
+      "gd": 3,
+      "played": 17
+    },
+    {
+      "rank": 9,
       "name": "Hull City AFC",
       "abbr": "HUL",
       "w": 6,
@@ -106,7 +119,7 @@
       "played": 17
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Newcastle United FC",
       "abbr": "NEW",
       "w": 7,
@@ -117,19 +130,6 @@
       "ga": 23,
       "gd": 3,
       "played": 17
-    },
-    {
-      "rank": 10,
-      "name": "Chelsea FC",
-      "abbr": "CHE",
-      "w": 7,
-      "d": 2,
-      "l": 7,
-      "pts": 23,
-      "gf": 30,
-      "ga": 29,
-      "gd": 1,
-      "played": 16
     },
     {
       "rank": 11,
@@ -163,12 +163,12 @@
       "abbr": "NOT",
       "w": 4,
       "d": 6,
-      "l": 6,
+      "l": 7,
       "pts": 18,
       "gf": 17,
-      "ga": 21,
-      "gd": -4,
-      "played": 16
+      "ga": 23,
+      "gd": -6,
+      "played": 17
     },
     {
       "rank": 14,
@@ -202,15 +202,28 @@
       "abbr": "COV",
       "w": 5,
       "d": 1,
-      "l": 10,
+      "l": 11,
       "pts": 16,
-      "gf": 17,
-      "ga": 34,
-      "gd": -17,
-      "played": 16
+      "gf": 18,
+      "ga": 37,
+      "gd": -19,
+      "played": 17
     },
     {
       "rank": 17,
+      "name": "Manchester United FC",
+      "abbr": "MUN",
+      "w": 3,
+      "d": 5,
+      "l": 9,
+      "pts": 14,
+      "gf": 23,
+      "ga": 35,
+      "gd": -12,
+      "played": 17
+    },
+    {
+      "rank": 18,
       "name": "Fulham FC",
       "abbr": "FUL",
       "w": 2,
@@ -223,7 +236,20 @@
       "played": 17
     },
     {
-      "rank": 18,
+      "rank": 19,
+      "name": "Crystal Palace FC",
+      "abbr": "CRY",
+      "w": 3,
+      "d": 4,
+      "l": 10,
+      "pts": 13,
+      "gf": 23,
+      "ga": 39,
+      "gd": -16,
+      "played": 17
+    },
+    {
+      "rank": 20,
       "name": "Ipswich Town FC",
       "abbr": "IPS",
       "w": 3,
@@ -234,32 +260,6 @@
       "ga": 35,
       "gd": -17,
       "played": 17
-    },
-    {
-      "rank": 19,
-      "name": "Crystal Palace FC",
-      "abbr": "CRY",
-      "w": 3,
-      "d": 3,
-      "l": 10,
-      "pts": 12,
-      "gf": 22,
-      "ga": 38,
-      "gd": -16,
-      "played": 16
-    },
-    {
-      "rank": 20,
-      "name": "Manchester United FC",
-      "abbr": "MUN",
-      "w": 2,
-      "d": 5,
-      "l": 9,
-      "pts": 11,
-      "gf": 21,
-      "ga": 35,
-      "gd": -14,
-      "played": 16
     }
   ]
 }

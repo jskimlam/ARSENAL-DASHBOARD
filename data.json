@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 14:20 UTC",
+  "updated": "2026-12-29 22:57 UTC",
   "standings": [
     {
       "rank": 1,
@@ -19,29 +19,42 @@
       "name": "Manchester City FC",
       "abbr": "MCI",
       "w": 10,
-      "d": 4,
+      "d": 5,
       "l": 3,
-      "pts": 34,
+      "pts": 35,
       "gf": 34,
       "ga": 22,
       "gd": 12,
-      "played": 17
+      "played": 18
     },
     {
       "rank": 3,
       "name": "Brighton & Hove Albion FC",
       "abbr": "BHA",
       "w": 10,
-      "d": 3,
+      "d": 4,
       "l": 4,
-      "pts": 33,
-      "gf": 36,
-      "ga": 11,
+      "pts": 34,
+      "gf": 37,
+      "ga": 12,
       "gd": 25,
-      "played": 17
+      "played": 18
     },
     {
       "rank": 4,
+      "name": "Leeds United FC",
+      "abbr": "LEE",
+      "w": 8,
+      "d": 6,
+      "l": 4,
+      "pts": 30,
+      "gf": 27,
+      "ga": 14,
+      "gd": 13,
+      "played": 18
+    },
+    {
+      "rank": 5,
       "name": "Liverpool FC",
       "abbr": "LIV",
       "w": 8,
@@ -54,7 +67,7 @@
       "played": 17
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Aston Villa FC",
       "abbr": "AVL",
       "w": 7,
@@ -63,19 +76,6 @@
       "pts": 28,
       "gf": 31,
       "ga": 23,
-      "gd": 8,
-      "played": 17
-    },
-    {
-      "rank": 6,
-      "name": "Leeds United FC",
-      "abbr": "LEE",
-      "w": 7,
-      "d": 6,
-      "l": 4,
-      "pts": 27,
-      "gf": 22,
-      "ga": 14,
       "gd": 8,
       "played": 17
     },
@@ -107,19 +107,6 @@
     },
     {
       "rank": 9,
-      "name": "Hull City AFC",
-      "abbr": "HUL",
-      "w": 6,
-      "d": 7,
-      "l": 4,
-      "pts": 25,
-      "gf": 23,
-      "ga": 17,
-      "gd": 6,
-      "played": 17
-    },
-    {
-      "rank": 10,
       "name": "Newcastle United FC",
       "abbr": "NEW",
       "w": 7,
@@ -132,17 +119,30 @@
       "played": 17
     },
     {
+      "rank": 10,
+      "name": "Hull City AFC",
+      "abbr": "HUL",
+      "w": 6,
+      "d": 7,
+      "l": 5,
+      "pts": 25,
+      "gf": 23,
+      "ga": 22,
+      "gd": 1,
+      "played": 18
+    },
+    {
       "rank": 11,
       "name": "Tottenham Hotspur FC",
       "abbr": "TOT",
       "w": 6,
-      "d": 5,
+      "d": 6,
       "l": 6,
-      "pts": 23,
-      "gf": 18,
-      "ga": 17,
+      "pts": 24,
+      "gf": 19,
+      "ga": 18,
       "gd": 1,
-      "played": 17
+      "played": 18
     },
     {
       "rank": 12,
@@ -159,6 +159,19 @@
     },
     {
       "rank": 13,
+      "name": "Everton FC",
+      "abbr": "EVE",
+      "w": 4,
+      "d": 7,
+      "l": 7,
+      "pts": 19,
+      "gf": 18,
+      "ga": 25,
+      "gd": -7,
+      "played": 18
+    },
+    {
+      "rank": 14,
       "name": "Nottingham Forest FC",
       "abbr": "NOT",
       "w": 4,
@@ -168,19 +181,6 @@
       "gf": 17,
       "ga": 23,
       "gd": -6,
-      "played": 17
-    },
-    {
-      "rank": 14,
-      "name": "Everton FC",
-      "abbr": "EVE",
-      "w": 4,
-      "d": 6,
-      "l": 7,
-      "pts": 18,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
       "played": 17
     },
     {

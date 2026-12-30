@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-30 13:28 UTC",
+  "updated": "2026-12-30 23:09 UTC",
   "standings": [
     {
       "rank": 1,
       "name": "Arsenal FC",
       "abbr": "ARS",
-      "w": 11,
+      "w": 12,
       "d": 5,
       "l": 1,
-      "pts": 38,
-      "gf": 29,
-      "ga": 15,
-      "gd": 14,
-      "played": 17
+      "pts": 41,
+      "gf": 31,
+      "ga": 16,
+      "gd": 15,
+      "played": 18
     },
     {
       "rank": 2,
@@ -42,6 +42,19 @@
     },
     {
       "rank": 4,
+      "name": "Liverpool FC",
+      "abbr": "LIV",
+      "w": 9,
+      "d": 6,
+      "l": 3,
+      "pts": 33,
+      "gf": 29,
+      "ga": 19,
+      "gd": 10,
+      "played": 18
+    },
+    {
+      "rank": 5,
       "name": "Leeds United FC",
       "abbr": "LEE",
       "w": 8,
@@ -54,72 +67,72 @@
       "played": 18
     },
     {
-      "rank": 5,
-      "name": "Liverpool FC",
-      "abbr": "LIV",
-      "w": 8,
-      "d": 6,
+      "rank": 6,
+      "name": "Brentford FC",
+      "abbr": "BRE",
+      "w": 7,
+      "d": 8,
       "l": 3,
-      "pts": 30,
-      "gf": 24,
-      "ga": 17,
-      "gd": 7,
-      "played": 17
+      "pts": 29,
+      "gf": 32,
+      "ga": 18,
+      "gd": 14,
+      "played": 18
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "name": "Chelsea FC",
+      "abbr": "CHE",
+      "w": 9,
+      "d": 2,
+      "l": 7,
+      "pts": 29,
+      "gf": 37,
+      "ga": 30,
+      "gd": 7,
+      "played": 18
+    },
+    {
+      "rank": 8,
       "name": "Aston Villa FC",
       "abbr": "AVL",
       "w": 7,
       "d": 7,
-      "l": 3,
+      "l": 4,
       "pts": 28,
-      "gf": 31,
-      "ga": 23,
-      "gd": 8,
-      "played": 17
-    },
-    {
-      "rank": 7,
-      "name": "Brentford FC",
-      "abbr": "BRE",
-      "w": 6,
-      "d": 8,
-      "l": 3,
-      "pts": 26,
-      "gf": 29,
-      "ga": 17,
-      "gd": 12,
-      "played": 17
-    },
-    {
-      "rank": 8,
-      "name": "Chelsea FC",
-      "abbr": "CHE",
-      "w": 8,
-      "d": 2,
-      "l": 7,
-      "pts": 26,
       "gf": 33,
-      "ga": 30,
-      "gd": 3,
-      "played": 17
+      "ga": 28,
+      "gd": 5,
+      "played": 18
     },
     {
       "rank": 9,
       "name": "Newcastle United FC",
       "abbr": "NEW",
       "w": 7,
-      "d": 4,
+      "d": 5,
       "l": 6,
-      "pts": 25,
-      "gf": 26,
-      "ga": 23,
+      "pts": 26,
+      "gf": 28,
+      "ga": 25,
       "gd": 3,
-      "played": 17
+      "played": 18
     },
     {
       "rank": 10,
+      "name": "AFC Bournemouth",
+      "abbr": "BOU",
+      "w": 7,
+      "d": 5,
+      "l": 6,
+      "pts": 26,
+      "gf": 24,
+      "ga": 23,
+      "gd": 1,
+      "played": 18
+    },
+    {
+      "rank": 11,
       "name": "Hull City AFC",
       "abbr": "HUL",
       "w": 6,
@@ -132,7 +145,7 @@
       "played": 18
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Tottenham Hotspur FC",
       "abbr": "TOT",
       "w": 6,
@@ -145,20 +158,20 @@
       "played": 18
     },
     {
-      "rank": 12,
-      "name": "AFC Bournemouth",
-      "abbr": "BOU",
-      "w": 6,
-      "d": 5,
-      "l": 6,
-      "pts": 23,
-      "gf": 22,
-      "ga": 23,
-      "gd": -1,
-      "played": 17
+      "rank": 13,
+      "name": "Nottingham Forest FC",
+      "abbr": "NOT",
+      "w": 4,
+      "d": 7,
+      "l": 7,
+      "pts": 19,
+      "gf": 19,
+      "ga": 25,
+      "gd": -6,
+      "played": 18
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Everton FC",
       "abbr": "EVE",
       "w": 4,
@@ -171,56 +184,43 @@
       "played": 18
     },
     {
-      "rank": 14,
-      "name": "Nottingham Forest FC",
-      "abbr": "NOT",
+      "rank": 15,
+      "name": "Manchester United FC",
+      "abbr": "MUN",
       "w": 4,
-      "d": 6,
-      "l": 7,
-      "pts": 18,
-      "gf": 17,
-      "ga": 23,
-      "gd": -6,
-      "played": 17
+      "d": 5,
+      "l": 9,
+      "pts": 17,
+      "gf": 25,
+      "ga": 35,
+      "gd": -10,
+      "played": 18
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Sunderland AFC",
       "abbr": "SUN",
       "w": 4,
       "d": 5,
-      "l": 8,
+      "l": 9,
       "pts": 17,
       "gf": 16,
-      "ga": 25,
-      "gd": -9,
-      "played": 17
+      "ga": 27,
+      "gd": -11,
+      "played": 18
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Coventry City FC",
       "abbr": "COV",
       "w": 5,
       "d": 1,
-      "l": 11,
+      "l": 12,
       "pts": 16,
-      "gf": 18,
-      "ga": 37,
-      "gd": -19,
-      "played": 17
-    },
-    {
-      "rank": 17,
-      "name": "Manchester United FC",
-      "abbr": "MUN",
-      "w": 3,
-      "d": 5,
-      "l": 9,
-      "pts": 14,
-      "gf": 23,
-      "ga": 35,
-      "gd": -12,
-      "played": 17
+      "gf": 19,
+      "ga": 40,
+      "gd": -21,
+      "played": 18
     },
     {
       "rank": 18,
@@ -228,12 +228,12 @@
       "abbr": "FUL",
       "w": 2,
       "d": 7,
-      "l": 8,
+      "l": 9,
       "pts": 13,
-      "gf": 15,
-      "ga": 27,
-      "gd": -12,
-      "played": 17
+      "gf": 16,
+      "ga": 29,
+      "gd": -13,
+      "played": 18
     },
     {
       "rank": 19,
@@ -241,12 +241,12 @@
       "abbr": "CRY",
       "w": 3,
       "d": 4,
-      "l": 10,
+      "l": 11,
       "pts": 13,
       "gf": 23,
-      "ga": 39,
-      "gd": -16,
-      "played": 17
+      "ga": 41,
+      "gd": -18,
+      "played": 18
     },
     {
       "rank": 20,
@@ -254,12 +254,12 @@
       "abbr": "IPS",
       "w": 3,
       "d": 4,
-      "l": 10,
+      "l": 11,
       "pts": 13,
       "gf": 18,
-      "ga": 35,
-      "gd": -17,
-      "played": 17
+      "ga": 39,
+      "gd": -21,
+      "played": 18
     }
   ]
 }

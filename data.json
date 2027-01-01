@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 14:17 UTC",
+  "updated": "2027-01-01 23:04 UTC",
   "standings": [
     {
       "rank": 1,
@@ -42,6 +42,19 @@
     },
     {
       "rank": 4,
+      "name": "Leeds United FC",
+      "abbr": "LEE",
+      "w": 9,
+      "d": 6,
+      "l": 4,
+      "pts": 33,
+      "gf": 30,
+      "ga": 15,
+      "gd": 15,
+      "played": 19
+    },
+    {
+      "rank": 5,
       "name": "Liverpool FC",
       "abbr": "LIV",
       "w": 9,
@@ -51,19 +64,6 @@
       "gf": 29,
       "ga": 19,
       "gd": 10,
-      "played": 18
-    },
-    {
-      "rank": 5,
-      "name": "Leeds United FC",
-      "abbr": "LEE",
-      "w": 8,
-      "d": 6,
-      "l": 4,
-      "pts": 30,
-      "gf": 27,
-      "ga": 14,
-      "gd": 13,
       "played": 18
     },
     {
@@ -176,12 +176,12 @@
       "abbr": "EVE",
       "w": 4,
       "d": 7,
-      "l": 7,
+      "l": 8,
       "pts": 19,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
-      "played": 18
+      "gf": 19,
+      "ga": 28,
+      "gd": -9,
+      "played": 19
     },
     {
       "rank": 15,
